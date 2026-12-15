@@ -12,7 +12,7 @@
   <img src="https://komarev.com/ghpvc/?username=zxfastxz&color=00ff41&style=for-the-badge&label=PROFILE+VIEWS" />
 </p>
 
-Sou formado em **Análise e Desenvolvimento de Sistemas** pelo **Senac** e estou iniciando minha **Pós-Graduação em Cibersegurança no CESAR**, área pela qual tenho grande interesse.
+Sou formado em **Análise e Desenvolvimento de Sistemas** pelo **Senac** e atualmente estou cursando a **Pós-Graduação em Cibersegurança no CESAR**, área pela qual tenho grande interesse.
 
 Meu foco está em cibersegurança e ethical hacking. Gosto de entender como os sistemas funcionam, identificar vulnerabilidades e buscar formas de torná-los mais seguros, sempre com foco em práticas éticas e responsáveis.
 
@@ -68,15 +68,51 @@ Sigo aprendendo e evoluindo todos os dias, com muita curiosidade e vontade de tr
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7F7F7&center=true&vCenter=true&width=850&lines=A+seguran%C3%A7a+perfeita+n%C3%A3o+existe,+mas+o+esfor%C3%A7o+precisa+ser+constante.)
 
 ---
-## Estudando...
+
+##  Áreas de Estudo & Desenvolvimento
+
+<div align="center">
+
+### `CYBERSECURITY / LEARNING ENVIRONMENT`
+
+` SYSTEM: ACTIVE ` &nbsp; `  TRACK: INFORMATION SECURITY `
+
+</div>
 
 ```text
-[████████████████████░░]  Cibersegurança
-[██████████████████░░░░]  Ethical Hacking
-[█████████████████░░░░░]  Redes
-[███████████████░░░░░░░]  Linux
-[██████████████░░░░░░░░]  Segurança Web
-[████████████░░░░░░░░░░]  Pentest
+┌──────────────────────────────────────────────────────────┐
+│ 01. SECURITY & OFFENSIVE TECHNOLOGIES                    │
+├──────────────────────────────────────────────────────────┤
+│                                                          │
+│  [01] ETHICAL HACKING                                    │
+│       └── Metodologias e técnicas de segurança           │
+│                                                          │
+│  [02] PENETRATION TESTING                                │
+│       └── Avaliação controlada de vulnerabilidades       │
+│                                                          │
+│  [03] WEB APPLICATION SECURITY                           │
+│       └── Segurança e análise de aplicações web          │
+│                                                          │
+├──────────────────────────────────────────────────────────┤
+│ 02. INFRASTRUCTURE & SYSTEMS                             │
+├──────────────────────────────────────────────────────────┤
+│                                                          │
+│  [04] NETWORK SECURITY                                   │                    
+│       └── Protocolos, tráfego e infraestrutura de redes  │
+│                                                          │
+│  [05] LINUX                                              │
+│       └── Sistemas operacionais e administração          │
+│                                                          │
+│  [06] VULNERABILITY ANALYSIS                             │
+│       └── Identificação e análise de vulnerabilidades    │
+│                                                          │
+└──────────────────────────────────────────────────────────┘
+```
 
+<div align="center">
+
+`CONTINUOUS LEARNING` · `TECHNICAL DEVELOPMENT` · `CYBERSECURITY`
+
+</div>
 
 
